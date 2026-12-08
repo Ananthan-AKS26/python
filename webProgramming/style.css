@@ -1,0 +1,20 @@
+p{
+color:red;
+background-color:skyblue;
+padding:20px;
+border:1px solid black;
+}
+.type-class{
+            color:red;
+            background-color:orange;
+           }
+.custom-class{
+              color:green;
+            background-color:pink;
+           }
+#unique-id{
+           color:black;
+            background-color:yellow;
+          }
+           
+              

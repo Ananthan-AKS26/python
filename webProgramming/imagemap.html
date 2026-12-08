@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+   <title>Image Map</title>
+</head>
+<body>
+   <h1>IMAGE MAP</h1>
+   <p>Click on different areas of the image:</p>
+   
+  
+   <img src="/home/s1mcabatch1/Desktop/Ananthakrishnan/img.jpeg" usemap="#mymap" alt="House Map">
+   
+   
+   <map name="mymap">
+      <area shape="rect" coords="50,100,200,250" href="#" onClick="showinfo('Front Window.')">
+      <area shape="circle" coords="300,150,70" href="#" onClick="showinfo('Front Door.')">
+      <area shape="poly" coords=" 150, 250, 400, 400, 250" href="#" onClick="showinfo(' Roof Top.')">
+   </map>
+   
+   <h2>Information</h2>
+   <p id="info">Click a mapped area to display information.</p>
+
+   <script>
+      function showinfo(message) {
+         document.getElementById("info").innerHTML = message;
+      }
+   </script>
+</body>
+</html>
+

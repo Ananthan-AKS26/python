@@ -1,0 +1,49 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+
+<h2>REGISTRATION FORM</h2>
+
+<form onsubmit="return validateForm()">
+    NAME: <input type="text" id="name"><br><br>
+    MOBILE: <input type="text" id="mobile"><br><br>
+    EMAIL: <input type="text" id="email"><br><br>
+    <input type="submit" value="submit">
+</form>
+
+<script>
+function validateForm() {
+    var name = document.getElementById("name").value;
+    var mobile = document.getElementById("mobile").value;
+    var email = document.getElementById("email").value;
+
+  
+    if (name.trim() == "") {
+        alert("please enter your name");
+        return false;
+    }
+
+   
+    if (!/^[0-9]{10}$/.test(mobile)) {
+        alert("Enter a valid 10-digit number");
+        return false;
+    }
+
+   
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        alert("Enter a valid email");
+        return false;
+    }
+
+    alert("Registration Successful");
+    return true;
+}
+</script>
+
+</body>
+</html>
+

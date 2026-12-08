@@ -1,0 +1,22 @@
+#mytable{
+         font-family:sans-serif;
+         width:50%;
+         background-color:tomato;
+         margin-top:50px;
+        }
+        th{
+           text-align:left;
+           padding:10px;
+           border:2px solid black;
+           background-color: lightseagreen;
+          }
+         td{
+            padding:10px;
+            border:1px solid black;
+           }
+           tr:nth-child(even){
+               background-color:chocolate;
+               }
+               tr:hover{
+                        background-color:white;
+                  }

@@ -1,0 +1,58 @@
+<html>
+<head>
+ <title>Student Registration Form</title>
+ </head>
+ <body>
+      <u><h1><center>STUDENT REGISTRATION FORM</center></h1></u>
+     <u> <h2>Personal Information</h2></u>
+      <form action="login.html" method="POST">
+     <b> <label>Student Name:</lebal></b>
+      <input type="text" name="studentname"><br><br>
+      <b><label>Gender:</label></b>
+      <input type="radio" name="gender" value="male">Male
+      <input type="radio" name="gender" value="female">Female
+      <br><br>
+       <b><label>Address:</label></b>
+      <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
+       <b><label>Academic Qualification:</label></b>
+      <select name="qualification">
+      <option value="select">-SELECT-</option>
+      <option value="sslc">SSLC</option>
+      <option value="plustwo">PLUS TWO</option>
+      <option value="ug">UG</option>
+      <option value="pg">PG</option>
+      <option value="phd">PHD</option>
+      </select><br><br>
+      <b><label>DOB:</label></b>
+      <input type="date" name="date"><br><br>
+      <b><label for="email">Email Address:</label></b>
+      <input type="email" id="email" name="email" placeholder="johndoe@example.com">
+      <br><br>
+      <b><label for="phn">Phone No:</label></b>
+      <input type="tel" id="tel" name="tele" placeholder="XXXXXXXXXX"><br><br>
+      
+      <b><label>Course:</label></b>
+      <select name="course">
+      <option value="select">-SELECT-</option>
+      <option value="Btech">Btech</option>
+      <option value="Mtech">Mtech</option>
+      <option value="Mca">MCA</option>
+      </select><br><br>
+       <b><label>Date of TC:</label></b>
+      <input type="date" name="date"><br><br>
+      <b> <label>Password:</lebal></b>
+      <input type="text" name="password"><br><br>
+      <b> <label>Retype Password:</lebal></b>
+      <input type="text" name="Retype password">
+      
+      <br><br>
+      <b><label for="studentFile">Upload Document:</label></b>
+    <input type="file" id="studentFile" name="studentFile"  required><br><br>
+      <a href="login.html"><input type="button" value="submit"></a>
+       <button type="reset" class="reset-btn">RESET</button>
+       
+
+      
+
+ </body>
+ </html>
